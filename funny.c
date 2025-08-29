@@ -1,0 +1,1 @@
+#include <stdio.h> int main(){float lol = 1.2;lol*=1.102;printf("%0.123124113f",lol);}
